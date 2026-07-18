@@ -20,8 +20,8 @@ Intra-campus peer-to-peer delivery platform for NIT Kurukshetra students.
 - Implemented: college-email OTP auth, AI-based ID verification, real-time tracking, in-app chat, secure UPI payments
 - Focused on production-grade practices: Helmet, rate limiting, input validation, JWT auth
 
-🔗 **Repo:** [Add GitHub link]  
-🔗 **Live Demo:** [Add demo link]
+🔗 **Repo:** [https://github.com/codexbeats/CampusRun---NIT-KKR](https://github.com/codexbeats/CampusRun---NIT-KKR)
+🔗 **Live Demo:** [https://campusrun-nitkkr.vercel.app/](https://campusrun-nitkkr.vercel.app/)
 
 ---
 
@@ -65,6 +65,6 @@ Intra-campus peer-to-peer delivery platform for NIT Kurukshetra students.
 ## 📫 Let’s Connect
 
 - Email: **gurmeetgodia@gmail.com**
-- LinkedIn: [Add LinkedIn URL]
+- LinkedIn: [https://www.linkedin.com/in/gurmeetgodia/](https://www.linkedin.com/in/gurmeetgodia/)
 - GitHub: [https://github.com/gurmeetgoria](https://github.com/gurmeetgoria)
 - Portfolio: [https://gurmeetgoria.pages.dev/](https://gurmeetgoria.pages.dev/)
