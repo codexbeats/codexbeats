@@ -66,5 +66,5 @@ Intra-campus peer-to-peer delivery platform for NIT Kurukshetra students.
 
 - Email: **gurmeetgodia@gmail.com**
 - LinkedIn: [https://www.linkedin.com/in/gurmeetgodia/](https://www.linkedin.com/in/gurmeetgodia/)
-- GitHub: [Click Here](https://github.com/gurmeetgoria)
+- GitHub: [Click Here](https://github.com/codexbeats)
 - Portfolio: [https://gurmeetgoria.pages.dev/](https://gurmeetgoria.pages.dev/)
