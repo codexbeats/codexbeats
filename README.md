@@ -7,8 +7,8 @@ I’m a B.Tech student in **Electronics and Communication Engineering (2024–20
 I build resilient systems at the intersection of **IoT sensor analytics, scalable data lakehouses, and applied AI**. I am passionate about bridging the gap between hardware/sensor data and intelligent software architectures.
 
 🔎 I’m currently open to:
-- **Research Internships** (Smart Mobility, Federated Learning, Computer Vision, Cloud Security)
-- **Software/Data Engineering Roles**
+- **Software Engineering Opportunities**
+- **Data Engineering Roles**
 - **Open-source collaboration opportunities**
 
 ---
@@ -28,11 +28,6 @@ I build resilient systems at the intersection of **IoT sensor analytics, scalabl
 ---
 
 ## 💼 Experience
-
-### Cloud Security Research Intern — NIT Kurukshetra (Jun 2026 – Jul 2026)
-
-- Focused on cybersecurity and privacy-preserving data streams under Prof. Vikas Mittal.
-- Built adaptive ingestion and drift mitigation architectures to ensure high data quality for downstream distributed analytics (Federated Learning).
 
 ### Open Source Software Engineer — GSSoC 2026 (May 2026 – Aug 2026)
 
